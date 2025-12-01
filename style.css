@@ -1,0 +1,111 @@
+:root {
+    /* Varsayılan Tema Değişkenleri */
+    --bg-color: #000000; /* Siyah Arka Plan */
+    --text-color: #FF8C00; /* Turuncu Yazı */
+    --accent-color: #FFD700; /* Vurgu Rengi (Butonlar vb.) */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* İçeriği yukarı hizala */
+    min-height: 100vh;
+    background-color: var(--bg-color); /* Tema Rengi */
+    color: white;
+}
+
+#app-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px; /* Uygulama genişliğini sınırla */
+    gap: 30px;
+}
+
+/* OKUMA EKRANI STİLİ */
+#reading-area {
+    flex: 2; /* İki kat daha geniş */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    border: 2px solid var(--accent-color);
+    background-color: var(--bg-color);
+    border-radius: 10px;
+    min-height: 500px;
+}
+
+#word-display {
+    font-size: 50px; /* Varsayılan font boyutu (JS ile değişecek) */
+    color: var(--text-color); /* Tema Rengi */
+    text-align: center;
+    min-height: 1.2em; /* Ekran titremesini engeller */
+    font-weight: bold;
+}
+
+#start-button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+    background-color: var(--accent-color);
+    color: black;
+    border: none;
+    border-radius: 5px;
+}
+
+/* AYARLAR PANELİ STİLİ */
+#settings-panel {
+    flex: 1; /* Bir kat genişlik */
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.setting-group {
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+
+#text-input {
+    width: 95%;
+    min-height: 150px;
+    padding: 10px;
+    resize: vertical;
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+/* SLIDER ve INPUT STİLİ */
+input[type="range"] {
+    width: 100%;
+    margin-top: 10px;
+}
+
+input[type="color"] {
+    margin-right: 15px;
+    border: none;
+    height: 30px;
+    width: 50px;
+    cursor: pointer;
+}
+
+#pause-resume-button {
+     /* Diğer butonlarla aynı stil */
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: var(--text-color);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}

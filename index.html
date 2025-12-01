@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hızlı Okuma Pratiği</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app-container">
+
+        <div id="reading-area">
+            <h1 id="word-display">Başlamak İçin Ayarlara Git</h1>
+            <button id="start-button">Başlat</button>
+        </div>
+
+        <div id="settings-panel">
+            <h2>⚙️ Uygulama Ayarları</h2>
+
+            <section class="setting-group">
+                <h3>1. Pratik Metni</h3>
+                <textarea id="text-input" placeholder="Buraya hızlı okuma yapmak istediğiniz metni yapıştırın veya yazın."></textarea>
+            </section>
+
+            <section class="setting-group">
+                <h3>2. Hız Ayarı (WPM)</h3>
+                <input type="range" id="speed-slider" min="100" max="1000" value="300">
+                <p>Mevcut Hız: <span id="wpm-display">300</span> Kelime/Dakika (WPM)</p>
+            </section>
+
+            <section class="setting-group">
+                <h3>3. Yazı Büyüklüğü</h3>
+                <input type="range" id="font-size-slider" min="30" max="100" value="50">
+                <p>Mevcut Boyut: <span id="font-size-display">50</span>px</p>
+            </section>
+
+            <section class="setting-group">
+                <h3>4. Tema Rengi</h3>
+                <label for="bg-color-picker">Arka Plan Rengi:</label>
+                <input type="color" id="bg-color-picker" value="#000000">
+
+                <label for="text-color-picker">Yazı Rengi:</label>
+                <input type="color" id="text-color-picker" value="#FF8C00">
+            </section>
+
+             <button id="pause-resume-button">Durdur</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
